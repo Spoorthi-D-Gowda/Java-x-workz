@@ -1,8 +1,4 @@
-class MethodFacebook {
-
-    public static void main(String[] args) {
-        createAccount("Spoorthi", 9876543210L, "fb123");
-    }
+class Facebook {
 
     static void createAccount(String name, long mobile, String password) {
 
@@ -11,4 +7,10 @@ class MethodFacebook {
         System.out.println(mobile);
         System.out.println(password);
     }
+}
+class SpotifyExecuter{
+	public static void main(String[] args) {
+		Facebook.createAccount("Spoorthi", 9876543210L, "fb123");
+    
+	}
 }

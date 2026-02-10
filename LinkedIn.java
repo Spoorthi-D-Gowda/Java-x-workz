@@ -1,8 +1,4 @@
-class MethodLinkedIn {
-
-    public static void main(String[] args) {
-        createAccount("Spoorthi", "spoorthi@gmail.com", "Developer");
-    }
+class LinkedIn {
 
     static void createAccount(String name, String email, String profession) {
 

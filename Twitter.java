@@ -1,8 +1,4 @@
-class MethodTwitter {
-
-    public static void main(String[] args) {
-        createAccount("Spoorthi", "spoorthi_t", "tw123");
-    }
+class Twitter {
 
     static void createAccount(String name, String username, String password) {
 

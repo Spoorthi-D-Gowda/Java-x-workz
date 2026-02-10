@@ -1,8 +1,4 @@
-class MethodGmail {
-
-    public static void main(String[] args) {
-        createAccount("Spoorthi", "spoorthi@gmail.com", "rec@gmail.com");
-    }
+class Gmail {
 
     static void createAccount(String name, String email, String recovery) {
 

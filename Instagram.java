@@ -1,8 +1,4 @@
-class MethodInstagram {
-
-    public static void main(String[] args) {
-        createAccount("spoorthi_c", "insta@gmail.com", "insta123");
-    }
+class Instagram {
 
     static void createAccount(String username, String email, String password) {
 

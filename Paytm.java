@@ -1,8 +1,5 @@
-class MethodPaytm {
+class Paytm {
 
-    public static void main(String[] args) {
-        createAccount("Spoorthi", 9876543210L, "Completed");
-    }
 
     static void createAccount(String name, long mobile, String kyc) {
 
