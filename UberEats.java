@@ -4,63 +4,73 @@ class UberEats {
 
     static int search(String foodName) {
 
-        if (foodName == "ubereats_food_1") { price = 111; return price; }
-        if (foodName == "ubereats_food_2") { price = 113; return price; }
-        if (foodName == "ubereats_food_3") { price = 115; return price; }
-        if (foodName == "ubereats_food_4") { price = 117; return price; }
-        if (foodName == "ubereats_food_5") { price = 119; return price; }
-        if (foodName == "ubereats_food_6") { price = 121; return price; }
-        if (foodName == "ubereats_food_7") { price = 123; return price; }
-        if (foodName == "ubereats_food_8") { price = 125; return price; }
-        if (foodName == "ubereats_food_9") { price = 127; return price; }
-        if (foodName == "ubereats_food_10") { price = 129; return price; }
-        if (foodName == "ubereats_food_11") { price = 131; return price; }
-        if (foodName == "ubereats_food_12") { price = 133; return price; }
-        if (foodName == "ubereats_food_13") { price = 135; return price; }
-        if (foodName == "ubereats_food_14") { price = 137; return price; }
-        if (foodName == "ubereats_food_15") { price = 139; return price; }
-        if (foodName == "ubereats_food_16") { price = 141; return price; }
-        if (foodName == "ubereats_food_17") { price = 143; return price; }
-        if (foodName == "ubereats_food_18") { price = 145; return price; }
-        if (foodName == "ubereats_food_19") { price = 147; return price; }
-        if (foodName == "ubereats_food_20") { price = 149; return price; }
-        if (foodName == "ubereats_food_21") { price = 151; return price; }
-        if (foodName == "ubereats_food_22") { price = 153; return price; }
-        if (foodName == "ubereats_food_23") { price = 155; return price; }
-        if (foodName == "ubereats_food_24") { price = 157; return price; }
-        if (foodName == "ubereats_food_25") { price = 159; return price; }
-        if (foodName == "ubereats_food_26") { price = 161; return price; }
-        if (foodName == "ubereats_food_27") { price = 163; return price; }
-        if (foodName == "ubereats_food_28") { price = 165; return price; }
-        if (foodName == "ubereats_food_29") { price = 167; return price; }
-        if (foodName == "ubereats_food_30") { price = 169; return price; }
-        if (foodName == "ubereats_food_31") { price = 171; return price; }
-        if (foodName == "ubereats_food_32") { price = 173; return price; }
-        if (foodName == "ubereats_food_33") { price = 175; return price; }
-        if (foodName == "ubereats_food_34") { price = 177; return price; }
-        if (foodName == "ubereats_food_35") { price = 179; return price; }
-        if (foodName == "ubereats_food_36") { price = 181; return price; }
-        if (foodName == "ubereats_food_37") { price = 183; return price; }
-        if (foodName == "ubereats_food_38") { price = 185; return price; }
-        if (foodName == "ubereats_food_39") { price = 187; return price; }
-        if (foodName == "ubereats_food_40") { price = 189; return price; }
-        if (foodName == "ubereats_food_41") { price = 191; return price; }
-        if (foodName == "ubereats_food_42") { price = 193; return price; }
-        if (foodName == "ubereats_food_43") { price = 195; return price; }
-        if (foodName == "ubereats_food_44") { price = 197; return price; }
-        if (foodName == "ubereats_food_45") { price = 199; return price; }
-        if (foodName == "ubereats_food_46") { price = 201; return price; }
-        if (foodName == "ubereats_food_47") { price = 203; return price; }
-        if (foodName == "ubereats_food_48") { price = 205; return price; }
-        if (foodName == "ubereats_food_49") { price = 207; return price; }
-        if (foodName == "ubereats_food_50") { price = 209; return price; }
-        if (foodName == "ubereats_food_51") { price = 211; return price; }
-        if (foodName == "ubereats_food_52") { price = 213; return price; }
-        if (foodName == "ubereats_food_53") { price = 215; return price; }
-        if (foodName == "ubereats_food_54") { price = 217; return price; }
-        if (foodName == "ubereats_food_55") { price = 219; return price; }
+        if (foodName == "chicken biryani") { price = 219; return price; }
+        if (foodName == "mutton biryani") { price = 259; return price; }
+        if (foodName == "egg biryani") { price = 179; return price; }
+        if (foodName == "chicken fried rice") { price = 189; return price; }
+        if (foodName == "egg fried rice") { price = 169; return price; }
+        if (foodName == "chicken noodles") { price = 199; return price; }
+        if (foodName == "egg noodles") { price = 179; return price; }
+        if (foodName == "chicken 65") { price = 229; return price; }
+        if (foodName == "chilli chicken") { price = 239; return price; }
+        if (foodName == "chicken lollipop") { price = 249; return price; }
 
-        else { System.out.println("food is not available in UberEats"); }
+        if (foodName == "butter chicken") { price = 269; return price; }
+        if (foodName == "chicken tikka") { price = 259; return price; }
+        if (foodName == "tandoori chicken") { price = 289; return price; }
+        if (foodName == "chicken curry") { price = 219; return price; }
+        if (foodName == "mutton curry") { price = 279; return price; }
+        if (foodName == "fish curry") { price = 249; return price; }
+        if (foodName == "prawn curry") { price = 299; return price; }
+        if (foodName == "keema masala") { price = 269; return price; }
+        if (foodName == "chicken korma") { price = 259; return price; }
+        if (foodName == "egg curry") { price = 179; return price; }
+
+        if (foodName == "chicken shawarma") { price = 199; return price; }
+        if (foodName == "grilled chicken") { price = 229; return price; }
+        if (foodName == "peri peri chicken") { price = 239; return price; }
+        if (foodName == "bbq chicken wings") { price = 249; return price; }
+        if (foodName == "chicken popcorn") { price = 189; return price; }
+
+        if (foodName == "chicken burger") { price = 179; return price; }
+        if (foodName == "double chicken burger") { price = 209; return price; }
+        if (foodName == "zinger burger") { price = 199; return price; }
+        if (foodName == "chicken sandwich") { price = 169; return price; }
+        if (foodName == "club sandwich") { price = 189; return price; }
+
+        if (foodName == "pepperoni pizza") { price = 299; return price; }
+        if (foodName == "chicken sausage pizza") { price = 289; return price; }
+        if (foodName == "meat lovers pizza") { price = 319; return price; }
+        if (foodName == "bbq chicken pizza") { price = 309; return price; }
+        if (foodName == "hawaiian pizza") { price = 299; return price; }
+
+        if (foodName == "chicken wrap") { price = 179; return price; }
+        if (foodName == "chicken taco") { price = 189; return price; }
+        if (foodName == "chicken burrito") { price = 209; return price; }
+        if (foodName == "chicken quesadilla") { price = 219; return price; }
+        if (foodName == "chicken nachos") { price = 199; return price; }
+
+        if (foodName == "fish fingers") { price = 189; return price; }
+        if (foodName == "prawn fry") { price = 259; return price; }
+        if (foodName == "crab masala") { price = 289; return price; }
+        if (foodName == "mutton kebab") { price = 279; return price; }
+        if (foodName == "seekh kebab") { price = 269; return price; }
+
+        if (foodName == "chicken pasta") { price = 199; return price; }
+        if (foodName == "white sauce pasta chicken") { price = 219; return price; }
+        if (foodName == "red sauce pasta chicken") { price = 209; return price; }
+        if (foodName == "lasagna chicken") { price = 229; return price; }
+        if (foodName == "mac and cheese chicken") { price = 199; return price; }
+
+        if (foodName == "chicken ramen") { price = 189; return price; }
+        if (foodName == "spicy chicken soup") { price = 159; return price; }
+        if (foodName == "chicken hot dog") { price = 169; return price; }
+        if (foodName == "loaded chicken fries") { price = 199; return price; }
+        if (foodName == "chicken steak") { price = 299; return price; }
+
+        else { 
+            System.out.println("food is not available in UberEats"); 
+        }
 
         return price;
     }

@@ -4,63 +4,75 @@ class Zepto {
 
     static int search(String foodName) {
 
-        if (foodName == "zepto_food_1") { price = 111; return price; }
-        if (foodName == "zepto_food_2") { price = 113; return price; }
-        if (foodName == "zepto_food_3") { price = 115; return price; }
-        if (foodName == "zepto_food_4") { price = 117; return price; }
-        if (foodName == "zepto_food_5") { price = 119; return price; }
-        if (foodName == "zepto_food_6") { price = 121; return price; }
-        if (foodName == "zepto_food_7") { price = 123; return price; }
-        if (foodName == "zepto_food_8") { price = 125; return price; }
-        if (foodName == "zepto_food_9") { price = 127; return price; }
-        if (foodName == "zepto_food_10") { price = 129; return price; }
-        if (foodName == "zepto_food_11") { price = 131; return price; }
-        if (foodName == "zepto_food_12") { price = 133; return price; }
-        if (foodName == "zepto_food_13") { price = 135; return price; }
-        if (foodName == "zepto_food_14") { price = 137; return price; }
-        if (foodName == "zepto_food_15") { price = 139; return price; }
-        if (foodName == "zepto_food_16") { price = 141; return price; }
-        if (foodName == "zepto_food_17") { price = 143; return price; }
-        if (foodName == "zepto_food_18") { price = 145; return price; }
-        if (foodName == "zepto_food_19") { price = 147; return price; }
-        if (foodName == "zepto_food_20") { price = 149; return price; }
-        if (foodName == "zepto_food_21") { price = 151; return price; }
-        if (foodName == "zepto_food_22") { price = 153; return price; }
-        if (foodName == "zepto_food_23") { price = 155; return price; }
-        if (foodName == "zepto_food_24") { price = 157; return price; }
-        if (foodName == "zepto_food_25") { price = 159; return price; }
-        if (foodName == "zepto_food_26") { price = 161; return price; }
-        if (foodName == "zepto_food_27") { price = 163; return price; }
-        if (foodName == "zepto_food_28") { price = 165; return price; }
-        if (foodName == "zepto_food_29") { price = 167; return price; }
-        if (foodName == "zepto_food_30") { price = 169; return price; }
-        if (foodName == "zepto_food_31") { price = 171; return price; }
-        if (foodName == "zepto_food_32") { price = 173; return price; }
-        if (foodName == "zepto_food_33") { price = 175; return price; }
-        if (foodName == "zepto_food_34") { price = 177; return price; }
-        if (foodName == "zepto_food_35") { price = 179; return price; }
-        if (foodName == "zepto_food_36") { price = 181; return price; }
-        if (foodName == "zepto_food_37") { price = 183; return price; }
-        if (foodName == "zepto_food_38") { price = 185; return price; }
-        if (foodName == "zepto_food_39") { price = 187; return price; }
-        if (foodName == "zepto_food_40") { price = 189; return price; }
-        if (foodName == "zepto_food_41") { price = 191; return price; }
-        if (foodName == "zepto_food_42") { price = 193; return price; }
-        if (foodName == "zepto_food_43") { price = 195; return price; }
-        if (foodName == "zepto_food_44") { price = 197; return price; }
-        if (foodName == "zepto_food_45") { price = 199; return price; }
-        if (foodName == "zepto_food_46") { price = 201; return price; }
-        if (foodName == "zepto_food_47") { price = 203; return price; }
-        if (foodName == "zepto_food_48") { price = 205; return price; }
-        if (foodName == "zepto_food_49") { price = 207; return price; }
-        if (foodName == "zepto_food_50") { price = 209; return price; }
-        if (foodName == "zepto_food_51") { price = 211; return price; }
-        if (foodName == "zepto_food_52") { price = 213; return price; }
-        if (foodName == "zepto_food_53") { price = 215; return price; }
-        if (foodName == "zepto_food_54") { price = 217; return price; }
-        if (foodName == "zepto_food_55") { price = 219; return price; }
+        if (foodName == "milk packet") { price = 29; return price; }
+        if (foodName == "curd packet") { price = 35; return price; }
+        if (foodName == "bread loaf") { price = 40; return price; }
+        if (foodName == "brown bread") { price = 45; return price; }
+        if (foodName == "butter 100g") { price = 55; return price; }
 
-        else { System.out.println("food is not available in Zepto"); }
+        if (foodName == "cheese slices") { price = 95; return price; }
+        if (foodName == "paneer 200g") { price = 110; return price; }
+        if (foodName == "tofu block") { price = 120; return price; }
+        if (foodName == "fresh cream") { price = 60; return price; }
+        if (foodName == "mayonnaise bottle") { price = 85; return price; }
+
+        if (foodName == "basmati rice 1kg") { price = 95; return price; }
+        if (foodName == "sona masoori rice") { price = 75; return price; }
+        if (foodName == "wheat flour 1kg") { price = 50; return price; }
+        if (foodName == "ragi flour") { price = 65; return price; }
+        if (foodName == "maida 1kg") { price = 45; return price; }
+
+        if (foodName == "tur dal 1kg") { price = 120; return price; }
+        if (foodName == "moong dal") { price = 110; return price; }
+        if (foodName == "chana dal") { price = 100; return price; }
+        if (foodName == "rajma 1kg") { price = 130; return price; }
+        if (foodName == "black chana") { price = 115; return price; }
+
+        if (foodName == "sunflower oil 1L") { price = 145; return price; }
+        if (foodName == "mustard oil") { price = 160; return price; }
+        if (foodName == "olive oil small") { price = 220; return price; }
+        if (foodName == "ghee 200g") { price = 180; return price; }
+        if (foodName == "salt 1kg") { price = 20; return price; }
+
+        if (foodName == "sugar 1kg") { price = 45; return price; }
+        if (foodName == "jaggery") { price = 55; return price; }
+        if (foodName == "tea powder") { price = 90; return price; }
+        if (foodName == "coffee powder") { price = 110; return price; }
+        if (foodName == "boost jar") { price = 190; return price; }
+
+        if (foodName == "corn flakes") { price = 160; return price; }
+        if (foodName == "oats pack") { price = 140; return price; }
+        if (foodName == "muesli") { price = 180; return price; }
+        if (foodName == "peanut butter") { price = 170; return price; }
+        if (foodName == "jam bottle") { price = 95; return price; }
+
+        if (foodName == "maggi pack") { price = 14; return price; }
+        if (foodName == "cup noodles") { price = 35; return price; }
+        if (foodName == "pasta packet") { price = 60; return price; }
+        if (foodName == "vermicelli") { price = 45; return price; }
+        if (foodName == "poha pack") { price = 50; return price; }
+
+        if (foodName == "banana dozen") { price = 60; return price; }
+        if (foodName == "apple 1kg") { price = 120; return price; }
+        if (foodName == "orange 1kg") { price = 90; return price; }
+        if (foodName == "pomegranate 1kg") { price = 140; return price; }
+        if (foodName == "watermelon") { price = 80; return price; }
+
+        if (foodName == "tomato 1kg") { price = 30; return price; }
+        if (foodName == "onion 1kg") { price = 35; return price; }
+        if (foodName == "potato 1kg") { price = 25; return price; }
+        if (foodName == "carrot 1kg") { price = 40; return price; }
+        if (foodName == "beans 500g") { price = 45; return price; }
+
+        if (foodName == "frozen peas") { price = 85; return price; }
+        if (foodName == "frozen corn") { price = 95; return price; }
+        if (foodName == "ice cubes pack") { price = 30; return price; }
+        if (foodName == "chocolate bar") { price = 40; return price; }
+        if (foodName == "biscuit pack") { price = 25; return price; }
+
+        else {
+            System.out.println("food is not available in Zepto");
+        }
 
         return price;
     }
