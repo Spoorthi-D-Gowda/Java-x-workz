@@ -1,0 +1,2 @@
+class TechBlog extends BlogSystem {
+}

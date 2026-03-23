@@ -1,0 +1,2 @@
+class ReelsEditor extends VideoEditor {
+}

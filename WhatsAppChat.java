@@ -1,0 +1,2 @@
+class WhatsAppChat extends ChatApplication {
+}

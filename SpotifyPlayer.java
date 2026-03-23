@@ -1,0 +1,2 @@
+class SpotifyPlayer extends MusicPlayer {
+}

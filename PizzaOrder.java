@@ -1,0 +1,2 @@
+class PizzaOrder extends FoodOrder {
+}

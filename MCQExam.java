@@ -1,0 +1,2 @@
+class MCQExam extends OnlineExam {
+}

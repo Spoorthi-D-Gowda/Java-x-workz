@@ -1,0 +1,2 @@
+class RainPrediction extends WeatherSystem {
+}

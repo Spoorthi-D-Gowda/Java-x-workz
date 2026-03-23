@@ -1,0 +1,2 @@
+class SmartLightSystem extends HomeAutomation {
+}

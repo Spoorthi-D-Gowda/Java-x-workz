@@ -1,0 +1,2 @@
+class GoogleSearch extends SearchEngine {
+}

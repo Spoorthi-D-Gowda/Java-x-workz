@@ -1,0 +1,2 @@
+class GoogleMapsNav extends NavigationSystem {
+}

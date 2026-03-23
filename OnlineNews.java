@@ -1,0 +1,2 @@
+class OnlineNews extends NewsPlatform {
+}

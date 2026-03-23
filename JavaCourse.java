@@ -1,0 +1,2 @@
+class JavaCourse extends OnlineCourse {
+}

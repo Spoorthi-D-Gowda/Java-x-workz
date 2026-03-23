@@ -1,0 +1,2 @@
+class InstagramApp extends SocialMedia {
+}

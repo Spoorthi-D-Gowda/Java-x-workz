@@ -1,0 +1,2 @@
+class MobileGame extends GamePlatform {
+}

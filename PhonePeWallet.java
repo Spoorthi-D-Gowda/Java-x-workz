@@ -1,0 +1,2 @@
+class PhonePeWallet extends DigitalWallet {
+}

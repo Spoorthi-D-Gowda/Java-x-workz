@@ -1,0 +1,2 @@
+class SmartWatch extends SmartDevice {
+}

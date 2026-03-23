@@ -1,0 +1,2 @@
+class AmazonCart extends ShoppingCart {
+}

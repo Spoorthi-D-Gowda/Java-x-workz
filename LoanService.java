@@ -1,0 +1,2 @@
+class LoanService extends BankService {
+}

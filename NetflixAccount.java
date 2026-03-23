@@ -1,0 +1,2 @@
+class NetflixAccount extends StreamingService {
+}
